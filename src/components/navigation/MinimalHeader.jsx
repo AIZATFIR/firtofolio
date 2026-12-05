@@ -28,6 +28,9 @@ export default function MinimalHeader() {
             <span className="tracking-widest font-bold">ZAFIR</span>
             <SemicolonGlitch className="font-mono text-base text-[var(--color-orange)]" />
           </a>
+          <a href="/demo/" className="font-mono text-xs font-bold hover:text-[var(--color-orange)]">
+            Demo
+          </a>
         </div>
 
         {/* Right Controls: Desktop Nav, Language Toggle [ID|EN], Palette (@skiper-ui/skiper24), Music (@skiper-ui/skiper25), Theme (@skiper-ui/skiper26) */}
